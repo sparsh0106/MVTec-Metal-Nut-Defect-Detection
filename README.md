@@ -224,3 +224,9 @@ Full analysis, charts, and per-image breakdowns are available in **[`RESULTS.md`
 | **ONNX INT8 (`256×256`, CPU Direct OpenCV+ORT)** | **0.8835** | 0.7273 | **0.7820** | 0.5646 | **2.658** | **10.768** | **23.279 (42.96 FPS)** |
 
 *\*Values in parentheses reflect the back-to-back Task 5 comparison run (`fp32_vs_int8_benchmark.csv`).*
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

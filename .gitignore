@@ -17,3 +17,7 @@ Thumbs.db
 !tasks.ipynb
 !*.pt
 !*.onnx
+
+# Always ignore Ultralytics auto-generated dataset caches
+*.cache
+outputs/**/*.cache
